@@ -1,4 +1,3 @@
-
 ***
 
 ### Presentation
@@ -14,9 +13,11 @@ Basically, you must create one XML file per type.
 
 --
 
-#### Define a type
+### Define a type
 
 This type will be used to identify the object we will create with the factory.
+
+`Type.java`
 
 ```java
 public enum Type
@@ -28,7 +29,7 @@ public enum Type
 
 --
 
-#### Create the object minimal properties
+### Create the object minimal properties
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -40,14 +41,14 @@ This is the minimal file content, but you can added any node you want and retrie
 In this case, the field 'index' is just used as an example.
 The requirement is simple: one XML per type.
 
-resources/factory/TYPE1.xml
+`resources/factory/TYPE1.xml`
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <object index="1">
 </object>
 ```
 
-resources/factory/TYPE2.xml
+`resources/factory/TYPE2.xml`
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <object index="2">
@@ -56,10 +57,12 @@ resources/factory/TYPE2.xml
 
 --
 
-#### Define the setup implementation
+### Define the setup implementation
 
 The setup is used to resolve the dependencies problem, which are provided by the factory.
 Then, as the object directly depends on the setup, it will be possible to add new dependencies without changing anything, excepted the setup.
+
+`Setup.java`
 
 ```java
 public class Setup
@@ -79,9 +82,11 @@ public class Setup
 
 --
 
-#### Create an abstract object with additional parameters and two implementations
+### Create an abstract object with additional parameters and two implementations
 
 This is our base object, using a single argument with the setup.
+
+`AbstractObject.java`
 
 ```java
 public abstract class AbstractObject
@@ -118,6 +123,8 @@ public abstract class AbstractObject
 
 And our two objects implementation.
 
+`ObjectType1`
+
 ```java
 public class ObjectType1
         extends AbstractObject
@@ -128,6 +135,8 @@ public class ObjectType1
     }
 }
 ```
+
+`ObjectType2.java`
 
 ```java
 public class ObjectType2
@@ -142,9 +151,11 @@ public class ObjectType2
 
 --
 
-#### Implement the factory
+### Implement the factory
 
 The factory depends on the object type and the setup implementation used. It also provides the dependencies used to the setup.
+
+`Factory.java`
 
 ```java
 public class Factory
@@ -183,7 +194,9 @@ public class Factory
 
 --
 
-#### Program test
+### Program test
+
+`AppFactory.java`
 
 ```java
 public final class AppFactory
@@ -210,7 +223,7 @@ public final class AppFactory
 
 --
 
-#### Conclusion
+### Conclusion
 
 You can now create multiple instances of any object type, create new types, add new parameters and extend the configuration easily.
 This is the lower level factory. A more powerful version of the factory can be found in *FactoryObjectGame*.
