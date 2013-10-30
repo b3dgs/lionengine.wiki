@@ -1,8 +1,7 @@
-
 ***
 
 
-## Presentation
+### Presentation
 
 The *FactoryObjectGame* improves the *FactoryGame* by creating typed object using a generic way.
 Also, the factory implementation is a bit more easer, as the configuration *Media* is already provided from the object type.
@@ -98,7 +97,7 @@ public final class ObjectType1
 }
 ```
 
-`ObjectType1`
+`ObjectType1.java`
 
 ```java
 public final class ObjectType2
@@ -186,7 +185,7 @@ public final class Factory
 
 ### Program test
 
-`AppFactory`
+`AppFactory.java`
 
 ```java
 public final class AppFactory
