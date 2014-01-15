@@ -1,14 +1,13 @@
 ***
 
-
 ### Presentation
 
-The *FactoryObjectGame* improves the *FactoryGame* by creating typed object using a generic way.
-Also, the factory implementation is a bit more easer, as the configuration *Media* is already provided from the object type.
+The *FactoryObjectGame* improves the *FactoryGame* by creating typed objects using a generic way.
+Also, the factory implementation is a bit more easer, as the configuration *Media* is already provided by the object type.
 The only constraint is to extend the enumeration type with *ObjectType*, in order to make it compatible.
 
 The *ObjectType* interface allows to get the target class instance, from the type, and also its configuration file.
-This way, no more switch is needed to create instance of object from their types, as it can be done automatically by reflection.
+This way, no more switch is needed to create instances of object from their types, as it can be done automatically by reflection.
 
 The only one argument should always be the same, using a *SetupGame* single argument.
 
@@ -154,10 +153,10 @@ public final class Setup
 
 ### Implement the factory
 
-As we used the default implementation of our ObjectType, all objects that can be created by the factory must be in *"factory/"* folder.
-To change that, you must change the implementation of the pathName.
+As we used the default implementation of our *ObjectType*, all objects that can be created by the factory must be in *"factory/"* folder.
+To change that, you must modify the implementation of the pathName.
 You can also override *createSetup(Type type)* which is the original setup creation method, by making it more complex in order to handle different directories.
-If you don't want to use internal reflection, you can define your own create method by using a classic switch and direct call the constructors.
+If you don't want to use internal reflection, you can define your own *create* method by using a classic switch and direct call the constructors.
 
 `Factory.java`
 
