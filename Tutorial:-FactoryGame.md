@@ -5,10 +5,10 @@
 The *FactoryGame* is designed to create new object instances from an enumeration type, solving its dependencies on other classes.
 This way it is really easy to create a new object, regardless of what it needs to be created.
 
-To handle the dependencies, a *SetupGame* par type will be created by the factory when initializing it. Requirements must be linked to the *SetupGame* from the factory during this process.
-Once this step is over, a simple call to create will provide a new instance of the type (it will internally link the *SetupGame* and the type to perform the construction with the additional object parameters).
+To handle the dependencies, a *SetupGame* per type will be created by the factory when initializing it. Requirements must be linked to the *SetupGame* from the factory during this process.
+Once this step is over, a simple call to *create()* will provide a new instance of the type (it will internally link the *SetupGame* and the type to perform the construction with the additional object parameters).
 
-The *SetupGame* is used to share data between multiple instance of an object. The minimum requirement is a configuration file, in XML. It is used to define some object properties.
+The *SetupGame* is used to share data between multiple instances of an object. The minimum requirement is a configuration file, in XML. It is used to define some object properties.
 Basically, you must create one XML file per type.
 
 --
@@ -37,7 +37,7 @@ public enum Type
 </object>
 ```
 
-This is the minimal file content, but you can added any node you want and retrieve them in your object.
+This is the minimal file content, but you can add any node you want and retrieve them in your object.
 In this case, the field 'index' is just used as an example.
 The requirement is simple: one XML per type.
 
@@ -153,7 +153,7 @@ public class ObjectType2
 
 ### Implement the factory
 
-The factory depends on the object type and the setup implementation used. It also provides the dependencies used to the setup.
+The factory depends on the object type and the setup implementation used. It also provides the dependencies used by the setup.
 
 `Factory.java`
 
