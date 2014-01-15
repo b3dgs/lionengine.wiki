@@ -1,6 +1,8 @@
+***
+
 ### Presentation
 
-The *WorldGame* is used as the main game container, rather than the *Sequence*, as it supports save and load features.
+The *WorldGame* is used as the main game container, rather than the *Sequence*, as it supports *save* and *load* features.
 The main goal of a world is to handle the game logic update and render order.
 With such a class, the *Sequence* is only used to load a *WorldGame*, update and render it, nothing more.
 
@@ -122,6 +124,6 @@ public final class AppWorld
 
 ### Conclusion
 
-As you can see, this is very basic. But once you add more things in your world (such as Map, Handler...),
-it will be easy to define a game saving and loading, as each complex object can be saved easely (*MapTile* already have save and load functions).
+As you can see, this is very basic. But once you will add more things in your world (such as Map, Handler...),
+it will be easy to define a game saving and loading, as each complex object can be saved easily (*MapTile* already have save and load functions).
 You can also implement different version of a world, and just select it from the *Sequence*, without changing any other thing.
