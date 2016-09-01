@@ -1,1 +1,1 @@
-* [Tutorial](https://github.com/b3dgs/lionengine/tree/master/lionengine-examples/src/main/java/com/b3dgs/lionengine/example)
+* [Example](https://github.com/b3dgs/lionengine/tree/master/lionengine-examples/src/main/java/com/b3dgs/lionengine/example)
