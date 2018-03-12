@@ -1,1 +1,5 @@
-* [Example](https://github.com/b3dgs/lionengine/tree/master/lionengine-examples/src/main/java/com/b3dgs/lionengine/example)
+* [Android](https://github.com/b3dgs/lionengine-core-android)
+* [Editor](https://github.com/b3dgs/lionengine-editor)
+* [Sample Project](https://github.com/b3dgs/sample-project)
+* [Example](https://github.com/b3dgs/lionengine-examples)
+* [Tutorials](https://github.com/b3dgs/lionengine-tutorials)
